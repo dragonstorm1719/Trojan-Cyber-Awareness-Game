@@ -47,3 +47,9 @@ The project was selected to be showcased at the Cheltenham Science Festival.
 - Add more levels and malware types
 - Improve visual effects and animations
 - Expand the leaderboard system
+
+## Leaderboard Server
+
+This game connects to a separate Node.js and Express leaderboard server.
+
+[View the Trojan Leaderboard repository](https://github.com/dragonstorm1719/Trojan-Leaderboard)
