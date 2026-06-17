@@ -1,0 +1,16 @@
+Library/
+Logs/
+UserSettings/
+Temp/
+Obj/
+Build/
+Builds/
+TrojanNew/
+
+.vs/
+.vscode/
+.utmp/
+*.csproj
+*.sln
+*.slnx
+.vsconfig
